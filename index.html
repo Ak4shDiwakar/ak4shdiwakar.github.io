@@ -1,251 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Akash_diwakar</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.3/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css">
-    <link rel="stylesheet" href="./css/index.css" />
-    <link rel="stylesheet" href="./css/nav.css" />
-    <link rel="stylesheet" href="./css/device.css"/>
-    <link rel="stylesheet" href="./css/dev.css"/>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <!-- <script>
-      $(document).ready(function () {
-        $("p").click(function () {
-          alert("You Clicked....");
-        });
-      });
-    </script> -->
-    <script src="./css/my.js"></script>
-    <script src="./css/nav.js"></script>
-  </head>
-  <body>
-    <nav>
-      <div class="navlogo">
-        <!-- <img src="./img/logo2.svg" alt="Logo Image" /> -->
-      </div>
-      <div class="hamburger">
-        <div class="line1"></div>
-        <div class="line2"></div>
-        <div class="line3"></div>
-      </div>
-      <ul class="nav-links">
-        <li><a href="#main">Home</a></li>
-        <li><a href="#About">About</a></li>
-        <li><a href="#Skills">Skills</a></li>
-        <li><a href="#Projects">Projects</a></li>
-        <li><a href="#Certificates">Certificates</a></li>
-        <!-- <li><button class="login-button" href="#">Login</button></li> -->
-        <!-- <li><button class="join-button" href="#">Join</button></li> -->
-      </ul>
-    </nav>
-    <div class="popup">
-        <button id="close">&times;</button>
-        <h2>Notification</h2>
-        <p>
-            If You Are Open this website in Mobile Phone Try to Open In PC or Laptop. This website under construction for Mobile Phone.Supported Resolution(1024x768 to 1920x1080)
-        </p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f10">
+  <title>Akash Diwakar | Cybersecurity Professional</title>
+  <meta name="description" content="Akash Diwakar’s cybersecurity portfolio. Application security, secure configuration reviews, Python projects and professional credentials.">
+  <link rel="canonical" href="https://ak4shdiwakar.github.io/">
+  <meta property="og:title" content="Akash Diwakar | Cybersecurity Professional">
+  <meta property="og:description" content="Application security, configuration reviews and hands-on cybersecurity projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ak4shdiwakar.github.io/">
+  <link rel="icon" type="image/svg+xml" href="img/ad.svg">
+  <link rel="preload" href="fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="main">
+  <a class="skip" href="#About">Skip to profile</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1.5h17.2c1 0 1.9.9 1.9 1.9v17.2c0 1-.9 1.9-1.9 1.9H3.4c-1 0-1.9-.9-1.9-1.9V3.4c0-1 .9-1.9 1.9-1.9Zm1.2 7.9h3.2v10H4.6zM6.2 4.3a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 0 0 0-3.7Zm3.7 5.1h3v1.4h.05c.45-.85 1.5-1.65 3.05-1.65 3.25 0 3.85 2.1 3.85 4.85v5.4h-3.2v-4.85c0-1.15 0-2.65-1.6-2.65-1.65 0-1.95 1.3-1.95 2.6v4.9H9.9z"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.19c-3.25.7-3.94-1.38-3.94-1.38-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.28 3.4.98.11-.75.41-1.27.74-1.56-2.59-.3-5.32-1.3-5.32-5.79 0-1.28.46-2.33 1.21-3.15-.12-.3-.52-1.49.12-3.11 0 0 .99-.32 3.22 1.2a11.2 11.2 0 0 1 5.86 0c2.23-1.52 3.2-1.2 3.2-1.2.65 1.62.25 2.81.13 3.11a4.55 4.55 0 0 1 1.21 3.15c0 4.5-2.73 5.48-5.34 5.77.42.36.79 1.08.79 2.18v3.2c0 .32.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap topbar">
+      <a href="#main" class="brand" aria-label="Akash Diwakar home"><img src="img/ad.svg" width="48" height="38" alt="">Akash Diwakar</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#About" aria-current="location">About</a>
+        <a href="#Experience">Experience</a>
+        <a href="#Skills">Skills</a>
+        <a href="#Projects">Projects</a>
+        <a href="#Certificates">Certifications</a>
+      </nav>
+      <a class="button download" href="Akash-Diwakar-CV.pdf" download>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+        Download CV
+      </a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg>
+      </button>
     </div>
-    <!--Script-->
-    <script type="text/javascript">
-window.addEventListener("load", function(){
-    setTimeout(
-        function open(event){
-            document.querySelector(".popup").style.display = "block";
-        },
-        200
-    )
-});
-document.querySelector("#close").addEventListener("click", function(){
-    document.querySelector(".popup").style.display = "none";
-});
-    </script>
-    <!---script-->
-    <section id="main">
-      <div class="bground">
-        <img src="./img/mylogo.png" class="logo" />
-        <a href="./Akash_diwakar.pdf" target="_blank" class="downloadbt"
-          ><i class="fa fa-cloud"></i> Download CV</a
-        >
-        <br>
-        <span class="word"></span>
-        <span class="sinfo">
-          <p class="data">
-            Hello, I’m <span class="coldata">Akash Diwakar</span>, Cyber
-            security Enthusiast <br />and Bug Hunter.
-          </p>
-        </span>
+  </header>
+  <main>
+    <section id="About" aria-labelledby="name">
+      <div class="wrap hero">
+        <div class="intro">
+          <p class="label">Cybersecurity professional</p>
+          <h1 id="name">Akash<br>Diwakar<span>.</span></h1>
+          <p class="summary">I test web and mobile applications, review system configurations and help teams fix security issues before release.</p>
+          <div class="actions">
+            <a href="https://www.linkedin.com/in/akashdiwakar/" class="button primary"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/Ak4shDiwakar" class="button"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
         </div>
+        <div class="art" aria-hidden="true">
+          <img src="img/fingerprint.svg" alt="" width="560" height="530" fetchpriority="high">
+        </div>
+      </div>
+      <ul class="wrap highlights" aria-label="Highlights">
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="12" r="9.5"/><path d="m10.2 19.7-2.5 10 8.3-4.6 8.3 4.6-2.5-10M12 12l2.7 2.7 5.3-5.3"/></svg>
+          <div><strong>CPENT</strong><span>EC-Council</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m1 12 15-7 15 7-15 7zm6 3v8q9 6 18 0v-8m5-2v10"/></svg>
+          <div><strong>M.Sc. Cyber Security</strong><span>National Forensic Sciences University</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h16v5q0 12-8 12T8 9zM8 7H2q0 10 8 10M24 7h6q0 10-8 10m-6 4v4m-6 3h12m-9 0 3-3 3 3"/></svg>
+          <div><strong>Top 1%</strong><span>TryHackMe</span></div>
+        </li>
+      </ul>
     </section>
 
-<!--Section 2: About me-->
-<section id="About">
-<div class="about">
-        <div class="column-2">
-            <h1>About me</h1>
-            <p>Hi! I'm Akash Diwakar, A Cyber Security Enthusiast and Bug Hunter.I am passionate about technology.I like to read about new technologies. I also like to keep abreast of the latest trends in the IT sector. I am a computer science student.</p>
-            <p>I also work as an Intern with <a class="colo" href="https://maksecurities.co.in/" color="black">MAK SECURITIES.</a> as a Cyber Crime investigator and consultant.
-            I also did an online Internship with VIEH Group and Build Keylogger detector using Python for linux. </p>    
-            <p>I also did an online Internship withe Gurugram police and learn about different kinds of Cyber Crime and how to tackle cyber crimes.I help people prevent their PC from being hacked by malware or viruses. </p>
-          </div>
-        <div class="column-2 large-profile">
-        </div>
-    </div>
-</section>
-
-<!--Section 4: Employment-->
-<section id="Education">
-<div class="Employment">  
-<div class="section-break"> </div>
-<h2 class="section-heading">Experience</h2>
-
-<div class="column-1">
-  <h2>Employment</h2>
-  <table class="table-style"> 
-    <tr>
-      <td>Cyber Security Intern /Keylogger Detector</td>
-      <td>VIEH Group</td>
-      <td>Mar 2022-Apr 2022</td>
-   </tr>
-   <tr>
-    <td>Cyber Security Intern</td>
-    <td>MAK SECURITIES </td>
-    <td>Jul 2021- Mar 2022</td>
- </tr>
-    <tr>
-      <td>Summer Intern</td>
-      <td>Gurugram Police</td>
-      <td>Jun 2021-Jul 2021</td>
-   </tr>
-  </table>
- </div>
-</section>
-
-<!--Section 5: Education and Skills-->
-<section id="Skills">
-  <div class="slills">
-<div class="column-2a">
-<h2>Education</h2>
-  <table class="table-style">
-    <tr>
-      <td>Chhatrapati Shahu Ji Maharaj University</td>
-      <td>2020-2023</td>
-    </tr>
-    <tr>
-      <td>B.N.S.D Inter College (12th)</td>
-      <td>2019-2020</td>
-    </tr>
-    <tr>
-      <td>High School (10th)</td>
-      <td>2018-2019</td>
-    </tr>
-    <tr>
-      <td>Information Security Diploma (By CERTSTORE)</td>
-      <td>2016-2017</td>
-    </tr>
-  </table>
-</div>
-  <div class="column-2a skl slk">
-     <h2>Skills</h2>
-    <table class="table-style">
-      <tr>
-        <td>OSINT    </td>
-        <td>⭐⭐⭐⭐⭐</td>
-      </tr>
-      <tr>
-        <td>NMAP    </td>
-        <td>⭐⭐⭐⭐</td>
-      </tr>
-      <tr>
-        <td>Burp Suite    </td>
-        <td>⭐⭐⭐⭐</td>
-      </tr>
-      <tr>
-        <td>WAPT    </td>
-        <td>⭐⭐⭐</td>
-      </tr>
-      <tr>
-          <td> VAPT    </td>
-          <td>⭐⭐⭐</td>
-        </tr>
-        <tr>
-        <td> HTML    </td>
-        <td>⭐⭐⭐</td>
-      </tr>
-      <tr>
-        <td> CSS    </td>
-        <td>⭐⭐⭐</td>
-      </tr>
-    </table>
-  </div>
-</div>
-</div>
-</section>
-<!--Section 3: Projects-->
-<section id="Projects">
-<div class="proje">
-<div class="section-heading"><h2>Projects</h2></div>
-<div class="column-4 project-1">
-  <a href="https://github.com/Ak4shDiwakar/Rakshak_Keylogger_Detector" target="_blank" class="openbt">OPEN</a>
-</div>
-
-<div class="column-4 project-2">
-  <a href="http://ak4shdiwakar.github.io/" target="_blank" class="openbt">OPEN</a>
-</div>
-
-<div class="column-4 project-3">
-  <button onclick="myFunction()" class="openbt">OPEN</button>
-  <script>
-    function myFunction() {
-      alert("This Project Under Construction.");
-    }
-    </script>
-</div>
-<!-- <div class="column-4 project-4">
-  <a href="#" target="_blank" class="openbt">OPEN</a>
-</div> -->
-</div>
-</section>
-<!--Section 3: Certificates-->
-<section id="Certificates">
-  <div class="certs">
-<h2 class="section-heading2">Certificates</h2>
-<div class="column-5 Certificates-1">
-    <a href="./img/cert1.jpeg" target="_blank" class="openbt">OPEN</a>
-</div>
-
-<div class="column-5 Certificates-2">
-    <a href="./img/cer2.jpeg" target="_blank" class="openbt">OPEN</a>
-</div>
-
-<div class="column-5 Certificates-3">
-    <a href="./img/Cert3.png" target="_blank" class="openbt">OPEN</a>
-</div>
-<div class="column-5 Certificates-4">
-    <a href="https://olympus1.mygreatlearning.com/course_certificate/AGJOLRPA" target="_blank" class="openbt">OPEN</a>
-</div>
-</div>
-</section>
-<a class="suppoprt-me" href="https://www.buymeacoffee.com/Ak4sh_diwakar" target="_blank"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a Coffee&nbsp&emoji=&slug=marioduarte&button_colour=FF5F5F&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00"></a>
-
-<!--Section 3: Certificates-->
-<!--footter-->
-<div class="footer-clean" style="padding-top: 400px;">
-  <footer>
-      <div class="container">
-          <div class="row justify-content-center">
-              <div class="col-lg-3 item social"><a href="#"><i class="icon ion-social-facebook"></i></a><a href="#"><i class="icon ion-social-twitter"></i></a><a href="#"><i class="icon ion-social-linkedin"></i></a><a href="#"><i class="icon ion-social-instagram"></i></a>
-                  <p class="copyright">Made With ❤️ By Akash_diwakar
-                  </p>
-              </div>
-          </div>
+    <section class="wrap block split" id="Experience" aria-labelledby="work-title">
+      <div><p class="label">01 / Career</p><h2 id="work-title">Experience</h2></div>
+      <div class="timeline">
+        <article>
+          <div class="row"><h3>Senior Executive Consultant</h3><span class="date">Jul 2025 – Present</span></div>
+          <p class="company">Deloitte · Mumbai</p>
+          <p>I assess enterprise applications and review secure configuration designs. I work with engineering teams to explain the impact of each finding and recommend fixes.</p>
+        </article>
+        <article>
+          <div class="row"><h3>Cybersecurity Intern</h3><span class="date">Jan – Jun 2025</span></div>
+          <p class="company">Deloitte · Mumbai</p>
+          <p>I tested web and mobile applications, documented vulnerabilities and compared system settings with security benchmarks.</p>
+        </article>
+        <details>
+          <summary>Earlier internships <span class="date">2021 – 2022</span></summary>
+          <ul class="earlier">
+            <li><strong>VIEH Group</strong> · Cybersecurity Intern <span class="date">Mar – Apr 2022</span></li>
+            <li><strong>MAK Securities</strong> · Cybersecurity Intern <span class="date">Jul 2021 – Mar 2022</span></li>
+            <li><strong>Gurugram Police</strong> · Cyber Security Summer Intern <span class="date">Jun – Jul 2021</span></li>
+          </ul>
+        </details>
       </div>
+    </section>
+
+    <div class="band">
+      <div class="wrap block double">
+        <section id="Skills" aria-labelledby="skills-title">
+          <p class="label">02 / Practice</p><h2 id="skills-title">Skills</h2>
+          <h3>Application security</h3>
+          <p>Web and mobile assessments, threat modeling, secure coding and Burp Suite.</p>
+          <h3>Infrastructure security</h3>
+          <p>Secure Configuration Design (SCD) reviews, vulnerability assessments, Tenable Nessus and Nmap.</p>
+          <h3>Detection and analysis</h3>
+          <p>Python, Linux, open-source intelligence (OSINT), Splunk searches and SIEM alert rules.</p>
+        </section>
+        <section id="Education" aria-labelledby="education-title">
+          <p class="label">03 / Studies</p><h2 id="education-title">Education</h2>
+          <h3>M.Sc. in Cyber Security</h3>
+          <p>National Forensic Sciences University (NFSU)</p>
+          <span class="date">Aug 2023 – Jul 2025</span>
+          <h3>Bachelor of Computer Applications</h3>
+          <p>Chhatrapati Shahu Ji Maharaj University</p>
+          <span class="date">2020 – 2023</span>
+        </section>
+      </div>
+    </div>
+
+    <section id="Projects" class="wrap block split" aria-labelledby="projects-title">
+      <div><p class="label">04 / Code</p><h2 id="projects-title">Projects</h2></div>
+      <div class="projects">
+        <article>
+          <a href="https://github.com/Ak4shDiwakar/Rakshak_Keylogger_Detector"><h3>Rakshak</h3><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p>A Python command-line tool I built to check for signs of keylogging and report the results.</p>
+          <span class="date">Python · Endpoint security</span>
+        </article>
+        <article>
+          <a href="https://github.com/Ak4shDiwakar/ak4shdiwakar.github.io"><h3>Portfolio website</h3><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p>The source for this site, including the responsive layout and the fingerprint illustration.</p>
+          <span class="date">HTML · CSS · JavaScript · SVG</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="Certificates" class="wrap block split" aria-labelledby="credentials-title">
+      <div><p class="label">05 / Credentials</p><h2 id="credentials-title">Certifications<br> &amp; training</h2></div>
+      <div>
+        <ul class="credentials">
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531043241853509633/"><strong>Certified Penetration Testing Professional (CPENT)</strong><span>EC-Council · Sep 2026</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="https://codered.eccouncil.org/certificate/00c40eed-b45c-4569-aec6-9c7d2e1d63db"><strong>Ethical Hacking Essentials</strong><span>EC-Council · Mar 2023</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="https://certificate.givemycertificate.com/c/5b1979b8-8724-494e-ac43-db91bde9de72"><strong>Security Analyst Bootcamp</strong><span>Virtually Testing Foundation · Mar 2023</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/SAP%20USA/5L6aBHz9ZYCs4eibk_SAP%20USA_s4uxNbSKs3bo9JQyD_1678741698684_completion_certificate.pdf#page=1"><strong>SAP USA Cybersecurity Engineering Virtual Experience Program</strong><span>Forage · Mar 2023 · PDF</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="https://certificates.picussecurity.com/en/verify/58368095145761"><strong>Fundamentals of SIEM Alert Rule Development</strong><span>Picus Security · Jan 2023</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/akashdiwakar/details/certifications/"><strong>Cyber Security Diploma</strong><span>CertStore</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></li>
+        </ul>
+        <details class="archive">
+          <summary>Earlier certificates</summary>
+          <a href="img/Cert3.png">Introduction to Cloud Security · Simplilearn</a>
+          <a href="img/cert4.png">Linux Tutorial · Great Learning</a>
+          <a href="img/cert1.jpeg">Cyber Security Summer Internship · Gurugram Police</a>
+          <a href="img/cer2.jpeg">#IAMCYBERAWARE pledge · Surat City Police</a>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap row">
+      <a class="brand" href="#main"><img src="img/ad.svg" width="40" height="32" alt="">Akash Diwakar</a>
+      <div class="footlinks">
+        <a href="https://www.linkedin.com/in/akashdiwakar/">LinkedIn</a>
+        <a href="https://github.com/Ak4shDiwakar">GitHub</a>
+        <a href="https://www.buymeacoffee.com/Ak4sh_diwakar">Buy me a coffee</a>
+      </div>
+      <a href="#main" class="back">Back to top ↑</a>
+    </div>
   </footer>
-</div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.3/js/bootstrap.bundle.min.js"></script>
-  </body>
+</body>
 </html>
