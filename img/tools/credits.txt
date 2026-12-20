@@ -1,0 +1,15 @@
+These marks identify the tools and platforms in the portfolio. They belong to their respective owners. No endorsement is implied.
+
+Burp Suite by PortSwigger, via Simple Icons (CC0). Orange and white fills applied.
+https://github.com/simple-icons/simple-icons/blob/develop/icons/burpsuite.svg
+
+Nmap eye from the Nmap Project's Zenmap application icon.
+https://github.com/nmap/nmap/blob/master/zenmap/zenmapCore/data/pixmaps/zenmap.png
+
+Tux by Larry Ewing, via SVG Logos.
+https://github.com/gilbarbara/logos/blob/master/logos/linux-tux.svg
+
+Tenable, Python and Splunk via Dashboard Icons (Apache License 2.0, see dashboard-icons-LICENSE.txt). Tenable uses a light blue fill for contrast. Splunk uses a scalable viewBox.
+https://github.com/homarr-labs/dashboard-icons/blob/main/svg/tenable.svg
+https://github.com/homarr-labs/dashboard-icons/blob/main/svg/python.svg
+https://github.com/homarr-labs/dashboard-icons/blob/main/svg/splunk.svg

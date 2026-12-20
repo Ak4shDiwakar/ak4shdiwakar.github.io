@@ -13,8 +13,8 @@
   <meta property="og:url" content="https://ak4shdiwakar.github.io/">
   <link rel="icon" type="image/svg+xml" href="img/ad.svg">
   <link rel="preload" href="fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="css/portfolio.css?v=f65d7559">
-  <script src="portfolio.js?v=f05aef49" defer></script>
+  <link rel="stylesheet" href="css/portfolio.css?v=3dbb6deb">
+  <script src="portfolio.js?v=84217656" defer></script>
 </head>
 <body id="main">
   <a class="skip" href="#About">Skip to profile</a>
@@ -48,6 +48,7 @@
   </header>
   <main>
     <section id="About" aria-labelledby="name">
+      <canvas class="pointer-field" width="780" height="780" aria-hidden="true"></canvas>
       <div class="wrap hero">
         <div class="intro">
           <p class="label">Cybersecurity professional</p>
@@ -58,8 +59,31 @@
             <a href="https://github.com/Ak4shDiwakar" class="button"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </div>
-        <div class="art" aria-hidden="true">
-          <img src="img/fingerprint.svg?v=231cdd9c" alt="" width="560" height="530" fetchpriority="high">
+        <div class="art">
+          <div class="scanner" aria-hidden="true">
+            <img src="img/fingerprint.svg?v=95d095a3" alt="" width="560" height="530" fetchpriority="high">
+            <span class="beam"></span>
+          </div>
+          <ul class="tools" aria-label="Tools and platforms">
+            <li><a href="#burp" aria-label="Burp Suite skills">
+              <span><img src="img/tools/burp.svg" width="32" height="32" alt=""></span>Burp Suite
+            </a></li>
+            <li><a href="#nmap" aria-label="Nmap skills">
+              <span><img src="img/tools/nmap.png" width="32" height="32" alt=""></span>Nmap
+            </a></li>
+            <li><a href="#nessus" aria-label="Tenable Nessus skills">
+              <span><img src="img/tools/tenable.svg" width="32" height="32" alt=""></span>Nessus
+            </a></li>
+            <li><a href="#python" aria-label="Python skills">
+              <span><img src="img/tools/python.svg" width="32" height="32" alt=""></span>Python
+            </a></li>
+            <li><a href="#splunk" aria-label="Splunk skills">
+              <span><img src="img/tools/splunk.svg" width="32" height="32" alt=""></span>Splunk
+            </a></li>
+            <li><a href="#linux" aria-label="Linux skills">
+              <span><img src="img/tools/linux.svg" width="32" height="32" alt=""></span>Linux
+            </a></li>
+          </ul>
         </div>
       </div>
       <ul class="wrap highlights" aria-label="Highlights">
@@ -107,11 +131,11 @@
         <section id="Skills" aria-labelledby="skills-title">
           <p class="label">02 / Practice</p><h2 id="skills-title">Skills</h2>
           <h3>Application security</h3>
-          <p>Web and mobile assessments, ethical hacking, threat modeling, secure coding and Burp Suite.</p>
+          <p>Web and mobile assessments, ethical hacking, threat modeling, secure coding and <span id="burp" class="skill-tool" tabindex="-1">Burp Suite</span>.</p>
           <h3>Infrastructure security</h3>
-          <p>Networking, Secure Configuration Design (SCD) reviews, vulnerability assessments, Tenable Nessus and Nmap.</p>
+          <p>Networking, Secure Configuration Design (SCD) reviews, vulnerability assessments, <span id="nessus" class="skill-tool" tabindex="-1">Tenable Nessus</span> and <span id="nmap" class="skill-tool" tabindex="-1">Nmap</span>.</p>
           <h3>Detection and analysis</h3>
-          <p>Python, Linux, open-source intelligence (OSINT), Splunk searches and SIEM alert rules.</p>
+          <p><span id="python" class="skill-tool" tabindex="-1">Python</span>, <span id="linux" class="skill-tool" tabindex="-1">Linux</span>, open-source intelligence (OSINT), <span id="splunk" class="skill-tool" tabindex="-1">Splunk</span> searches and SIEM alert rules.</p>
         </section>
         <section id="Education" aria-labelledby="education-title">
           <p class="label">03 / Studies</p><h2 id="education-title">Education</h2>
