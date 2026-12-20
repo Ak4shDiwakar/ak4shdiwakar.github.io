@@ -6,6 +6,7 @@ const sections = links.map(link => document.querySelector(link.hash));
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
   nav.classList.toggle('open', open);
+  if (open) links[0].focus({ preventScroll: true });
 }
 
 menu.hidden = false;
@@ -21,7 +22,7 @@ document.addEventListener('keydown', event => {
   }
 });
 document.addEventListener('focusin', event => {
-  if (!event.target.closest('header')) setMenu(false);
+  if (!nav.contains(event.target) && !menu.contains(event.target)) setMenu(false);
 });
 window.matchMedia('(max-width: 940px)').addEventListener('change', () => setMenu(false));
 

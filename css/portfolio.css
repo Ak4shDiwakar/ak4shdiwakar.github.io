@@ -47,7 +47,7 @@ header {
   position: sticky;
   z-index: 5;
   top: 0;
-  background: rgb(8 14 16 / 96%);
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
 .topbar, .brand, nav, .row, .button, .actions, .footlinks { display: flex; align-items: center; }
@@ -107,7 +107,7 @@ h1 {
   font-weight: 650;
   font-size: clamp(86px, 8.6vw, 128px);
   line-height: .92;
-  letter-spacing: -.078em;
+  letter-spacing: -.05em;
   margin: 24px 0 28px -.047em;
 }
 h1 span { color: var(--mint); }
@@ -141,7 +141,7 @@ h1 span { color: var(--mint); }
 .double { grid-template-columns: 1fr 1fr; gap: 12%; }
 .band, footer { background: var(--panel); border-block: 1px solid var(--line); }
 .block .label { font-size: 12px; }
-h2 { font-size: clamp(36px, 3.7vw, 52px); letter-spacing: -.065em; font-weight: 600; line-height: 1.04; margin-top: 15px; }
+h2 { font-size: clamp(36px, 3.7vw, 52px); letter-spacing: -.05em; font-weight: 600; line-height: 1.04; margin-top: 15px; }
 h3 { font-size: clamp(20px, 1.75vw, 25px); font-weight: 600; letter-spacing: -.04em; line-height: 1.25; }
 .company { color: var(--mint); margin: 6px 0 12px; font-weight: 550; }
 .date { font: 500 13px/1.5 var(--mono); color: #a2b8b6; }
@@ -202,13 +202,25 @@ footer .brand { font-size: 18px; }
 @media (max-width: 940px) {
   :root { --bar: 72px; }
   .topbar { flex-wrap: wrap; gap: 12px; }
+  html:not(.js) header { position: relative; }
   .download { margin-left: auto; }
   nav { order: 4; width: 100%; justify-content: center; flex-wrap: wrap; gap: 6px 24px; padding-bottom: 12px; }
   .js nav { display: none; }
-  .js nav.open { display: flex; }
+  .js nav.open {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 18px 22px #0003;
+    max-height: calc(100dvh - var(--bar));
+    overflow-y: auto;
+  }
+  .actions { gap: 12px; }
+  .actions .button { padding-inline: 17px; }
   .js #menu { display: block; margin-right: -10px; }
   h1 { font-size: 9.8vw; }
-  .art img { width: 100%; }
   .highlights li { flex-direction: column; text-align: center; padding-inline: 10px; }
   .highlights { padding-block: 24px; }
   .highlights svg { width: 30px; height: 30px; }
@@ -218,7 +230,6 @@ footer .brand { font-size: 18px; }
 }
 @media (max-width: 760px) {
   body { font-size: 16px; }
-  html:not(.js) header { position: relative; }
   .hero { grid-template-columns: 1fr; padding: 56px 0 18px; }
   #About { background: radial-gradient(ellipse 80% 45% at 55% 57%, #0a2725, transparent); }
   .wrap { width: 88%; }
@@ -228,7 +239,6 @@ footer .brand { font-size: 18px; }
   h1 { font-size: clamp(76px, 18.9vw, 106px); margin: 22px 0 24px; }
   .summary { margin-inline: auto; text-wrap: balance; }
   .art { margin: 20px auto 0; width: min(100%, 395px); }
-  .art img { width: 100%; }
   .art::before { inset: -10% -30%; }
   .label { font-size: 12px; letter-spacing: .11em; }
   .actions { gap: 12px; margin-top: 26px; }
@@ -258,12 +268,13 @@ footer .brand { font-size: 18px; }
   .download { font-size: 13px; min-height: 40px; padding-inline: 10px; gap: 6px; }
   nav { flex-direction: column; align-items: stretch; padding: 0 10px 20px; gap: 0; }
   nav a[aria-current]::after { display: none; }
-  .js nav.open { max-height: 65vh; overflow: auto; }
+  .js nav.open { padding-inline: 6%; }
 }
 @media (max-width: 380px) {
   .topbar .brand { font-size: 0; }
   .topbar .brand img { width: 42px; }
-  .actions .button { padding-inline: 13px; }
+  .actions .button { padding-inline: 11px; }
+  h1 { font-size: min(20.5vw, 76px); }
   .label { font-size: 11px; }
   .summary { font-size: 17px; }
 }
