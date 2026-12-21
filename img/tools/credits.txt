@@ -13,3 +13,17 @@ Tenable, Python and Splunk via Dashboard Icons (Apache License 2.0, see dashboar
 https://github.com/homarr-labs/dashboard-icons/blob/main/svg/tenable.svg
 https://github.com/homarr-labs/dashboard-icons/blob/main/svg/python.svg
 https://github.com/homarr-labs/dashboard-icons/blob/main/svg/splunk.svg
+
+Postman, ZAP and Kali Linux via Dashboard Icons (Apache License 2.0, see dashboard-icons-LICENSE.txt).
+https://github.com/homarr-labs/dashboard-icons/blob/main/svg/postman.svg
+https://github.com/homarr-labs/dashboard-icons/blob/main/png/owasp-zap.png
+https://github.com/homarr-labs/dashboard-icons/blob/main/svg/kali-linux.svg
+
+Wireshark and Metasploit via Simple Icons (CC0). Light blue fills for contrast.
+https://github.com/simple-icons/simple-icons/blob/develop/icons/wireshark.svg
+https://github.com/simple-icons/simple-icons/blob/develop/icons/metasploit.svg
+
+Armitage application icon from the Armitage project.
+https://github.com/rsmudge/armitage/blob/master/dist/unix/armitage-logo.png
+
+The Tenable mark identifies both Tenable.sc and Nessus Professional.

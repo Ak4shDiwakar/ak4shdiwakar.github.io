@@ -205,16 +205,42 @@ h1 span { color: var(--mint); }
 }
 .tools img { width: 52%; height: 52%; object-fit: contain; }
 .tools [href="#nmap"] img { width: 75%; height: 75%; }
-.tools [href="#linux"] img, .tools [href="#nessus"] img { width: 62%; height: 62%; }
+.tools [href="#tenable"] img, .tools [href="#postman"] img, .tools [href="#zap"] img { width: 60%; height: 60%; }
 .tools [href="#burp"] img { border-radius: 14%; }
 .tools a:is(:hover, :focus-visible) { color: var(--mint); }
 .tools a:is(:hover, :focus-visible) span {
   border-color: var(--mint);
   box-shadow: 0 0 24px #29ffbe40, inset 0 0 14px #32fbc021;
 }
+.tool-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 20px;
+  margin-top: 12px;
+}
 .skill-tool {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 42px;
+  padding-block: 5px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.35;
   scroll-margin-top: min(24vh, 230px);
-  white-space: nowrap;
+}
+.skill-tool img { flex: none; object-fit: contain; }
+#burp img, #armitage img { border-radius: 4px; }
+#nmap img { width: 30px; height: 30px; margin-inline: -3px; }
+#Skills, #Education { min-width: 0; }
+.timeline .company ~ p + p { margin-top: 14px; }
+@media (max-width: 940px) {
+  .tool-list { column-gap: 12px; }
+  .skill-tool { font-size: 15px; gap: 9px; }
+}
+@media (max-width: 350px) {
+  .skill-tool { font-size: 14px; gap: 7px; }
+  .skill-tool img { width: 21px; height: 21px; }
 }
 .skill-tool:target {
   color: var(--mint);
@@ -326,7 +352,7 @@ footer .brand { font-size: 18px; }
   .actions .button { padding-inline: 17px; }
   .js #menu { display: block; margin-right: -10px; }
   h1 { font-size: 9.8vw; }
-  .intro .summary { padding-right: 12px; }
+  .intro .summary { padding-right: 30px; }
   .highlights li { flex-direction: column; text-align: center; padding-inline: 10px; }
   .highlights { padding-block: 24px; }
   .highlights svg { width: 30px; height: 30px; }
@@ -344,7 +370,7 @@ footer .brand { font-size: 18px; }
   .intro .label::before { display: none; }
   h1 { font-size: clamp(76px, 18.9vw, 106px); margin: 22px 0 24px; }
   .intro .summary { padding-right: 0; margin-inline: auto; text-wrap: balance; }
-  .tools { --edge: 10%; --side: 4%; }
+  .tools { --edge: 11%; --side: 6%; }
   .scanner { width: 90%; }
   .art { margin: 40px auto 24px; width: min(100%, 395px); }
   .art::before { inset: -10% -30%; }
@@ -379,7 +405,7 @@ footer .brand { font-size: 18px; }
   .js nav.open { padding-inline: 6%; }
 }
 @media (max-width: 380px) {
-  .tools { --edge: 12%; --side: 5%; }
+  .tools { --edge: 12%; --side: 7%; }
   .tools a { font-size: 10px; gap: 4px; }
   .topbar .brand { font-size: 0; }
   .topbar .brand img { width: 42px; }
