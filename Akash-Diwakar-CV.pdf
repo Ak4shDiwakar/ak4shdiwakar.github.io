@@ -1,114 +1,114 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 4 0 R /F1 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R] >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/akashdiwakar/)
->> /Border [ 0 0 0 ] /Rect [ 49 742.0898 166.036 752.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/Ak4shDiwakar)
->> /Border [ 0 0 0 ] /Rect [ 173.38 742.0898 277.411 752.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://ak4shdiwakar.github.io/)
->> /Border [ 0 0 0 ] /Rect [ 284.755 742.0898 376.294 752.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Length 5201 >>
+stream
+.08 .16 .24 rg BT /F1 26 Tf 41 790.00 Td (Akash Diwakar) Tj ET
+.02 .32 .51 rg BT /F1 13 Tf 41 769.00 Td (Application Security & Vulnerability Management) Tj ET
+.02 .32 .51 rg BT /F0 9 Tf 41 753.00 Td (linkedin.com/in/akashdiwakar) Tj ET
+.02 .32 .51 rg BT /F0 9 Tf 177 753.00 Td (github.com/Ak4shDiwakar) Tj ET
+.02 .32 .51 rg BT /F0 9 Tf 305 753.00 Td (ak4shdiwakar.github.io) Tj ET
+.02 .32 .51 rg BT /F0 9 Tf 418 753.00 Td (tryhackme.com/p/t0xich4cker) Tj ET
+.02 .32 .51 rg BT /F1 10 Tf 41 745.00 Td (PROFESSIONAL SUMMARY) Tj ET
+.68 .8 .86 RG .6 w 41 740 m 554 740 l S
+.08 .16 .24 rg BT /F0 10.5 Tf 41 724.00 Td (Cybersecurity consultant at Deloitte with experience in web and mobile application testing, infrastructure) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 41 708.00 Td (vulnerability management and secure configuration reviews. I use Tenable Security Center and Nessus) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 41 692.00 Td (Professional to assess exposure and help engineering teams prioritize fixes by business impact.) Tj ET
+.02 .32 .51 rg BT /F1 10 Tf 41 662.00 Td (EXPERIENCE) Tj ET
+.68 .8 .86 RG .6 w 41 657 m 554 657 l S
+.02 .32 .51 rg BT /F0 10 Tf 472.85 635.00 Td (Jul 2025 - Present) Tj ET
+.08 .16 .24 rg BT /F1 11 Tf 41 635.00 Td (Senior Executive Consultant  |  Deloitte, Mumbai) Tj ET
+.02 .32 .51 rg 42 621 3 3 re f
+.08 .16 .24 rg BT /F0 10.5 Tf 53 619.00 Td (Assess enterprise applications and review Secure Configuration Designs \(SCDs\).) Tj ET
+.02 .32 .51 rg 42 603 3 3 re f
+.08 .16 .24 rg BT /F0 10.5 Tf 53 601.00 Td (Explain how findings could affect business operations and recommend which issues engineering teams) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 53 585.00 Td (should address first.) Tj ET
+.02 .32 .51 rg 42 569 3 3 re f
+.08 .16 .24 rg BT /F0 10.5 Tf 53 567.00 Td (Supported the migration of Tenable Security Center to a new data center and completed the configuration) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 53 551.00 Td (review for the new environment.) Tj ET
+.02 .32 .51 rg BT /F0 10 Tf 462.83 527.00 Td (Jan 2025 - Jun 2025) Tj ET
+.08 .16 .24 rg BT /F1 11 Tf 41 527.00 Td (Cybersecurity Intern  |  Deloitte, Mumbai) Tj ET
+.02 .32 .51 rg 42 513 3 3 re f
+.08 .16 .24 rg BT /F0 10.5 Tf 53 511.00 Td (Tested web and mobile applications and documented vulnerabilities.) Tj ET
+.02 .32 .51 rg 42 495 3 3 re f
+.08 .16 .24 rg BT /F0 10.5 Tf 53 493.00 Td (Compared system settings with security benchmarks to identify configuration gaps.) Tj ET
+.02 .32 .51 rg BT /F0 10 Tf 466.17 469.00 Td (Jun 2021 - Jul 2021) Tj ET
+.08 .16 .24 rg BT /F1 11 Tf 41 469.00 Td (Cyber Security Summer Intern  |  Gurugram Police) Tj ET
+.02 .32 .51 rg 42 455 3 3 re f
+.08 .16 .24 rg BT /F0 10.5 Tf 53 453.00 Td (Studied email investigations, mobile security and financial fraud with the Cyber Crime Cell.) Tj ET
+.02 .32 .51 rg BT /F1 10 Tf 41 421.00 Td (TECHNICAL SKILLS) Tj ET
+.68 .8 .86 RG .6 w 41 416 m 554 416 l S
+.08 .16 .24 rg BT /F1 10.5 Tf 41 400.00 Td (Application security) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 400.00 Td (Web and mobile vulnerability assessment and penetration testing \(VAPT\), threat) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 384.00 Td (modeling, Burp Suite) Tj ET
+.08 .16 .24 rg BT /F1 10.5 Tf 41 366.00 Td (Infrastructure security) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 366.00 Td (Vulnerability management, SCD reviews, Tenable Security Center \(Tenable.sc\),) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 350.00 Td (Nessus Professional, Nmap, networking) Tj ET
+.08 .16 .24 rg BT /F1 10.5 Tf 41 332.00 Td (Languages) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 332.00 Td (Hindi and English) Tj ET
+.02 .32 .51 rg BT /F1 10 Tf 41 300.00 Td (EDUCATION) Tj ET
+.68 .8 .86 RG .6 w 41 295 m 554 295 l S
+.02 .32 .51 rg BT /F0 10 Tf 464.5 273.00 Td (Aug 2023 - Jul 2025) Tj ET
+.08 .16 .24 rg BT /F1 11 Tf 41 273.00 Td (M.Sc. in Cyber Security) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 41 257.00 Td (National Forensic Sciences University \(NFSU\)) Tj ET
+.02 .32 .51 rg BT /F0 10 Tf 466.17 235.00 Td (Jul 2020 - Jun 2023) Tj ET
+.08 .16 .24 rg BT /F1 11 Tf 41 235.00 Td (Bachelor of Computer Applications) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 41 219.00 Td (Chhatrapati Shahu Ji Maharaj University) Tj ET
+.02 .32 .51 rg BT /F1 10 Tf 41 189.00 Td (CERTIFICATIONS AND TRAINING) Tj ET
+.68 .8 .86 RG .6 w 41 184 m 554 184 l S
+.08 .16 .24 rg BT /F0 10.5 Tf 41 168.00 Td (Certified Penetration Testing Professional \(CPENT\)  |  EC-Council  |  Sep 2026) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 41 152.00 Td (Ethical Hacking Essentials  |  EC-Council  |  Mar 2023) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 41 136.00 Td (Cyber Security Diploma  |  CertStore) Tj ET
+.02 .32 .51 rg BT /F1 10 Tf 41 106.00 Td (PROJECTS) Tj ET
+.68 .8 .86 RG .6 w 41 101 m 554 101 l S
+.08 .16 .24 rg BT /F1 10.5 Tf 41 85.00 Td (The SE7EN Trials) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 85.00 Td (Designed a capture-the-flag room with seven puzzles covering OSINT, web) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 69.00 Td (security, cryptography and steganography.) Tj ET
+.08 .16 .24 rg BT /F1 10.5 Tf 41 51.00 Td (Rakshak) Tj ET
+.08 .16 .24 rg BT /F0 10.5 Tf 164 51.00 Td (Built a Python command-line tool to detect signs of keylogging.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tryhackme.com/p/t0xich4cker)
->> /Border [ 0 0 0 ] /Rect [ 383.638 742.0898 500.17 752.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [41 750 160.036 763] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/akashdiwakar) >> >>
 endobj
 8 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/Ak4shDiwakar/Rakshak_Keylogger_Detector)
->> /Border [ 0 0 0 ] /Rect [ 49 204.5298 91.3639 216.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [177 750 283.031 763] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Ak4shDiwakar) >> >>
 endobj
 9 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
+<< /Type /Annot /Subtype /Link /Rect [305 750 398.539 763] /Border [0 0 0] /A << /S /URI /URI (https://ak4shdiwakar.github.io) >> >>
 endobj
 10 0 obj
-<<
-/PageMode /UseNone /Pages 12 0 R /Type /Catalog
->>
-endobj
-11 0 obj
-<<
-/Author (Akash Diwakar) /CreationDate (D:20261221032538+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261221032538+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Cybersecurity professional resume) /Title (Akash Diwakar | Cybersecurity Professional) /Trapped /False
->>
-endobj
-12 0 obj
-<<
-/Count 1 /Kids [ 9 0 R ] /Type /Pages
->>
-endobj
-13 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1931
->>
-stream
-Gatm<gJ[&k&:N^lqD#;k9ROs!hD1+Z#n%o7c0T<_08cOWRb4oIP(?<sn_:@5O>)O#?sQ_tE2:4<53b>;#p&pubMQ_8n0NUC9+su,JgHeEiBV>k??#VaRCQJb%&)R&N58m]^`E3(dHOe^V[J7D$p,7()-UX]%jF&%A*2(N%7,l[/[0&.gZiLrXjN$I(rkp!XGHWS_%-g#e,K?^T0o7,rqh+I7W7VC1j(E3Vp_c\Sl6eH=9teT0GE-&9$&h`P1h%Kc<_'sVPdk7/ccr,?UeZfkh&6VX9"'6dG"Pjdl0!TBI/V@k^me!bgHm=08KgAZ%mtZfk`FG0"NsbXu1=$^$l)m-)^-#9Z=u`Zp%YR1*/AeRV7&;:lUGVQ8N)RM02M/<D(HEo*a)oAmt%Z.pC7.o)mdPNUDfG*W:9(NS3.TV<@`>gZdo?r;2tQdG<]&mX*d+Jbp)l*4g@*7_eM4CB+!!DWZ<$KI9/,k]9K&UHG?f3'>SK&AEZOS$RbLan(1>7,`G7;W>udE[BJMF=E#FU'OaBkVf'aA!(^[#k$6g;Sl!noo=30<3E'l.>/RGZD\>"=[=,II?Hi>_RNRL$[%Ia`@2BLBtumCL4F;":L9UfgQaC;TE60<Rh^Yd+$Pr2V\jCs%o+CKCm0`O4d-_3\MU0TNfSG'3(6)W"H&@Am^s9^JN,-mFC%LCKEbPIP>IP!F29U?LAdp8;2T"kbg*/h[,#M\B\m)Pmr%,Z?*DhY3W+]^rgqSeG57A4hV^P,/JNQ-i+?40$,WM-LlQ240r8P&DMiO2(d>M\'!ODt(XB98<+=tSU@%Z$mlq5hH1EYJ2MKb1_2?>:L<Hla'd"qEdPkE::rsoAHlQd-Tm;'F$9Q65ML>_2/bU'e,76jqIZ`f]:__4pM`*c)jd,*V;h8F4$_do[(!C`YBK&_chP]AboC-qbZ#`r=aDSIaDB*hkM2mFb+9g_.;Hssea4`N?cMLaq?2YHf!\-'nVgBLD]Z$c-\8K('@2[gH[%YO0goe9VC3?W$eY[0:NL'im%Fd%mVrG*P?OK^R+&eP<#QZN<D-7X\XAF1oc+7kbi<P+)IBl,P.M`GtV(#gZcCRNW(lPi!g!jdFBiU3?j+N0rq`PFh@StB24=sC+mL#9>B::*RYWMeQ>BJf6hkh&g$\@1_f@PJRCRjW:eDZ_9Q.>j(egREChC.8JoskK=+7L'DH$B[>6p2CeLNEIfX(i>H:/sa\*T*-b(s^Wdf([QCGkfe.=pR_7\lhj/Y>H7Q'I$$o1.>te0q3l.EZen-OnjH(h"]F(E"<lT\/Z9OZ1!]MNbif4qjfL>I8%Q:_j'5!S.4a4'.\a>%PiAj4F,9J!+KFX4CP&lZ.Ok!ZBe0*")PDHEQ6aPc$8d6L0K-_%1oU'.JO74-6eCkqt)8m%?Q5M"enPdXNb<a2jqiHiDG/;4<"2X`YY^Mdc43AA6^'UcYQS)NUP\#J<u!oT8qB2Qb>-Od*S,02q-^hVBr"BQX49UElgZ;_t(qmiLZh0'2l#\BMC/YH_gKGN/C0P#lAaLe.-TTC33^.+\8[;ALV@C(St$'O4@oNke2Kc`rql2NXrpd8R0%GK,YF:6%8/J[8X/t=)h^$k0dscA@UK%0Y*]QAFO"a*CFd)RS5*XYB<]EK40t"\p-3f;NKbhCNG8=e'no2<t?m,k"UJk#+g20Ad+4R"TS"+Y/0GSL>B>.%,4]8Q99_:,h,O$4K0tR-jo%ii,4AGccTF0?5icL9FjqPR,po*&ku('gK0fASV*6aD>5^%Q0/@ZMSq7T:%mED`L-,e]dX(NQfM6Vp?<g`kBZUh-VBM_jEa:fUP_-?-6rYTALT0-724j3]ppb+MZuTp_D@F\H+^9pGZaPJjE16hdiDT5R&ka.V$;_$RlRHdFXS^Tk9u,Xh(M.[MEPcEf1?`H8<q/;n@m-QcMdu7RC"a~>endstream
+<< /Type /Annot /Subtype /Link /Rect [418 750 536.532 763] /Border [0 0 0] /A << /S /URI /URI (https://tryhackme.com/p/t0xich4cker) >> >>
 endobj
 xref
-0 14
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000507 00000 n 
-0000000687 00000 n 
-0000000868 00000 n 
-0000001052 00000 n 
-0000001255 00000 n 
-0000001502 00000 n 
-0000001572 00000 n 
-0000001900 00000 n 
-0000001960 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000286 00000 n 
+0000000356 00000 n 
+0000000431 00000 n 
+0000005683 00000 n 
+0000005836 00000 n 
+0000005985 00000 n 
+0000006133 00000 n 
 trailer
-<<
-/ID 
-[<fd9e2232e8f0b9bd62b060727e589b9d><fd9e2232e8f0b9bd62b060727e589b9d>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 11 0 R
-/Root 10 0 R
-/Size 14
->>
+<< /Size 11 /Root 1 0 R >>
 startxref
-3983
+6287
 %%EOF
